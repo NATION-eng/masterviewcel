@@ -56,14 +56,6 @@ export const ExecutiveMessage: React.FC = () => {
                 <div>
                   <p className="text-xs font-bold text-slate-900 uppercase">CAC Certified</p>
                   <p className="text-[11px] text-slate-500 font-mono">BN: 3684306</p>
-                  <a
-                    href="/images/cac-certificate.jpg"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[10px] text-mcel-purple hover:underline font-bold inline-flex items-center gap-0.5 mt-0.5"
-                  >
-                    View Certificate &rarr;
-                  </a>
                 </div>
               </div>
             </div>
@@ -79,14 +71,6 @@ export const ExecutiveMessage: React.FC = () => {
                   <span className="text-[10px] text-slate-500">Registered Business Name</span>
                 </div>
               </div>
-              <a
-                href="/images/cac-certificate.jpg"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[10px] font-bold text-mcel-purple bg-purple-50 hover:bg-purple-100 border border-purple-200 px-2 py-1 rounded"
-              >
-                Certificate
-              </a>
             </div>
 
           </div>
