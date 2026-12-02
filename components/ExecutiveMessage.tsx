@@ -90,7 +90,7 @@ export const ExecutiveMessage: React.FC = () => {
             </p>
 
             {/* Vision & Mission Cards */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 mb-6 sm:mb-8">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5">
               <div className="p-4 sm:p-5 rounded-2xl bg-slate-50 border border-slate-200 hover:border-purple-300 transition-colors">
                 <h4 className="text-sm sm:text-base font-bold text-slate-900 font-heading mb-1.5 sm:mb-2">
                   Vision Statement
@@ -108,21 +108,6 @@ export const ExecutiveMessage: React.FC = () => {
                   To deliver unparalleled excellence in engineering and consulting services through innovation, integrity, client-focused solutions, safety, and environmental stewardship.
                 </p>
               </div>
-            </div>
-
-            {/* Nigerian Local Content & ISO Commitment Box */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-purple-900 to-slate-900 text-white flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-              <div>
-                <span className="text-[10px] font-bold uppercase tracking-wider text-amber-400 block mb-0.5">
-                  100% Indigenous Nigerian Enterprise
-                </span>
-                <p className="text-xs sm:text-sm font-semibold">
-                  Committed to NOGICD Act, local capacity building, and safety.
-                </p>
-              </div>
-              <span className="px-3 py-1.5 rounded-lg bg-white/10 text-white text-xs font-mono font-bold shrink-0 border border-white/20">
-                Port Harcourt HQ
-              </span>
             </div>
 
           </div>
