@@ -10,7 +10,7 @@ interface MobileActionBarProps {
 
 export const MobileActionBar: React.FC<MobileActionBarProps> = ({ onOpenRfq }) => {
   return (
-    <div className="fixed bottom-0 inset-x-0 z-30 md:hidden bg-white/95 backdrop-blur-md border-t border-slate-200/90 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe transition-all">
+    <div className="fixed bottom-0 inset-x-0 z-30 md:hidden bg-white border-t border-slate-200/90 shadow-[0_-4px_20px_rgba(0,0,0,0.06)] pb-safe">
       <div className="grid grid-cols-4 h-14 items-center text-center">
         
         {/* 1. Call Desk */}

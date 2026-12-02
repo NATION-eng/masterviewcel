@@ -154,28 +154,29 @@ export const HeroAgency: React.FC<HeroAgencyProps> = ({ onOpenRfq, onOpenVideo }
       onTouchMove={handleTouchMove}
       onTouchEnd={handleTouchEnd}
       aria-label="Homepage engineering slideshow. Press Left or Right arrow keys to navigate."
-      className="relative w-full min-h-[580px] sm:min-h-[620px] lg:min-h-[660px] bg-slate-900 overflow-hidden select-none outline-none group/hero"
+      className="relative isolate w-full min-h-[580px] sm:min-h-[620px] lg:min-h-[660px] bg-slate-900 overflow-hidden select-none outline-none touch-pan-y group/hero"
     >
       
       {/* Background Image Layer with Subtle Depth Vignette */}
-      <div className="absolute inset-0 z-0">
-        <AnimatePresence mode="wait">
+      <div className="absolute inset-0 z-0 pointer-events-none">
+        <AnimatePresence initial={false}>
           <motion.div
             key={currentSlide}
-            initial={{ opacity: 0, scale: 1.04 }}
-            animate={{ opacity: 1, scale: 1 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
-            transition={{ duration: 0.8, ease: "easeInOut" }}
-            className="relative w-full h-full"
+            transition={{ duration: 0.6, ease: "easeInOut" }}
+            className="absolute inset-0 w-full h-full"
           >
             <Image
               src={active.bgImage}
               alt={active.title}
               fill
-              className="object-cover object-center filter brightness-[0.82] lg:brightness-[0.88]"
+              className="object-cover object-center"
               priority
             />
-            {/* Cinematic Gradient: Leaves top and right side open and vivid, provides dark contrast on bottom-left for text */}
+            {/* Darkening scrim + Cinematic Gradient without CSS filter/drop-shadow GPU thrashing */}
+            <div className="absolute inset-0 bg-slate-950/20" />
             <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/75 via-50% to-transparent lg:bg-gradient-to-tr lg:from-slate-950/95 lg:via-slate-950/60 lg:via-45% lg:to-transparent" />
           </motion.div>
         </AnimatePresence>
@@ -193,25 +194,25 @@ export const HeroAgency: React.FC<HeroAgencyProps> = ({ onOpenRfq, onOpenVideo }
       </div>
 
       {/* Main Container */}
-      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full min-h-[580px] sm:min-h-[640px] lg:min-h-[700px] flex flex-col justify-end pb-14 sm:pb-16 lg:pb-20 pt-16 sm:pt-20 lg:pt-24">
+      <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full min-h-[580px] sm:min-h-[620px] lg:min-h-[660px] flex flex-col justify-end pb-14 sm:pb-16 lg:pb-20 pt-16 sm:pt-20 lg:pt-24">
         
         <div className="max-w-3xl">
           
           {/* Cinematic Content Section (Desktop & Mobile Unified) */}
           <motion.div
             key={`card-${currentSlide}`}
-            initial={{ opacity: 0, y: 20 }}
+            initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5, delay: 0.1 }}
+            transition={{ duration: 0.4, ease: "easeOut" }}
             className="bg-transparent p-0 max-w-2xl relative pb-3 lg:pb-6"
           >
             {/* Responsive Bold Headline */}
-            <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white font-heading tracking-tight leading-[1.18] sm:leading-[1.12] mb-3 sm:mb-5 drop-shadow-lg">
+            <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white font-heading tracking-tight leading-[1.18] sm:leading-[1.12] mb-3 sm:mb-5">
               {active.title}
             </h1>
 
             {/* Subtitle */}
-            <p className="text-slate-200 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed mb-5 sm:mb-7 max-w-2xl drop-shadow-md">
+            <p className="text-slate-200 text-xs sm:text-sm md:text-base lg:text-lg leading-relaxed mb-5 sm:mb-7 max-w-2xl">
               {active.desc}
             </p>
 
@@ -246,7 +247,7 @@ export const HeroAgency: React.FC<HeroAgencyProps> = ({ onOpenRfq, onOpenVideo }
                 href="#services"
                 className="inline-flex items-center justify-center space-x-3 text-white hover:text-amber-300 font-semibold text-xs sm:text-sm transition-colors group cursor-pointer py-2 sm:py-0"
               >
-                <span className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/20 backdrop-blur-md shadow-md flex items-center justify-center border border-white/30 group-hover:bg-white/30 group-hover:scale-105 transition-all shrink-0">
+                <span className="w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/20 sm:backdrop-blur-md shadow-md flex items-center justify-center border border-white/30 group-hover:bg-white/30 group-hover:scale-105 transition-all shrink-0">
                   <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5 text-white group-hover:text-amber-300 transition-transform group-hover:translate-x-1" />
                 </span>
                 <span className="underline decoration-white/40 group-hover:decoration-amber-300 underline-offset-4 font-bold tracking-wide">
