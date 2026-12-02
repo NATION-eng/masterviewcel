@@ -17,11 +17,6 @@ export const HseSection: React.FC = () => {
           
           {/* Left Text & Zero Incident Culture */}
           <div className="lg:col-span-6 space-y-4 sm:space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider border border-amber-400/30">
-              <ShieldCheck className="w-3.5 h-3.5 text-amber-400" />
-              <span>HSE & Quality Assurance</span>
-            </div>
-
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold font-heading leading-tight text-white">
               Zero Negative Incidents: <br className="hidden sm:block" />
               <span className="text-amber-400">Our Uncompromising Safety Promise</span>
