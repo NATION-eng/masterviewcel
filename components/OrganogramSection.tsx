@@ -337,11 +337,6 @@ export const OrganogramSection: React.FC = () => {
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6 sm:gap-8">
             
             <div className="max-w-2xl space-y-3">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-mcel-purple text-xs font-extrabold tracking-wider uppercase">
-                <GitBranch className="w-3.5 h-3.5 text-amber-500" />
-                <span>Institutional Governance & Structure</span>
-              </div>
-
               <h2 className="text-xl sm:text-2xl lg:text-3xl font-extrabold text-slate-900 font-heading">
                 Corporate Governance & Organizational Structure
               </h2>

@@ -58,9 +58,6 @@ export const ProjectSpotlight: React.FC = () => {
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 sm:mb-12">
           <div>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-mcel-purple text-xs font-extrabold tracking-wider uppercase mb-2 sm:mb-3">
-              <Building className="w-3.5 h-3.5 text-amber-500" /> Proven Field Execution
-            </div>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">
               Flagship Delivered Contracts
             </h2>

@@ -49,11 +49,6 @@ export default function LogisticsPage() {
 
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-4 sm:mb-6 border border-amber-400/30">
-                <Truck className="w-4 h-4" />
-                <span>Global Supply Chain & Heavy Haulage</span>
-              </div>
-
               <h1 className="text-2xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold font-heading tracking-tight leading-tight mb-4 sm:mb-6">
                 End-to-End <span className="text-amber-400">Logistics & Supply Chain</span> Excellence
               </h1>

@@ -105,10 +105,6 @@ export const BeforeAfterSlider: React.FC = () => {
       {/* Header Info */}
       <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-6 pb-6 border-b border-slate-800 gap-4 sm:gap-6">
         <div>
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-[11px] sm:text-xs font-bold uppercase tracking-wider mb-2.5 border border-amber-400/30">
-            <SlidersHorizontal className="w-3.5 h-3.5" />
-            <span>Interactive Engineering Comparison</span>
-          </div>
           <div className="flex items-center gap-2 mb-2">
             <div className="relative w-8 h-6 bg-white rounded-md p-0.5 shrink-0 border border-slate-700">
               <Image src="/images/logos/totalenergies.png" alt="TotalEnergies Logo" fill className="object-contain" />

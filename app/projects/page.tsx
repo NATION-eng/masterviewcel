@@ -609,10 +609,6 @@ export default function ProjectsPage() {
         <section className="py-14 sm:py-20 lg:py-24 bg-slate-900 text-white relative overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold uppercase tracking-wider mb-4 border border-amber-400/30">
-                <Building className="w-4 h-4" />
-                <span>Track Record & Verified Field Execution</span>
-              </div>
               <h1 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold font-heading tracking-tight leading-tight mb-4">
                 Delivered Engineering Contracts & Case Studies
               </h1>
@@ -919,9 +915,6 @@ export default function ProjectsPage() {
             </div>
 
             <div className="max-w-3xl mb-8 sm:mb-10">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-extrabold tracking-wider uppercase mb-2.5">
-                <Camera className="w-3.5 h-3.5" /> Case Study: Nigerian Army 16 Brigade • 9 Completed Photos
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">
                 Military Recreation & Sports Complex, Yenagoa
               </h2>
@@ -977,10 +970,6 @@ export default function ProjectsPage() {
             
             <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-12 gap-6">
               <div className="max-w-3xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-3 border border-emerald-500/30">
-                  <Camera className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Verified Field Case Study • 9 Technical Progression Photos</span>
-                </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white font-heading">
                   Nigeria LNG Limited (NLNG) — Roof Waterproofing & Re-Felting
                 </h2>
@@ -1120,9 +1109,6 @@ export default function ProjectsPage() {
 
             <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-12 gap-6">
               <div className="max-w-3xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold tracking-wider uppercase mb-3">
-                  <Camera className="w-3.5 h-3.5" /> Case Study: Horandez & Detroit • 9 Field Construction Photos
-                </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">
                   40m × 40m Heavy Steel Warehouse & Offices, Iriebe
                 </h2>
@@ -1245,9 +1231,6 @@ export default function ProjectsPage() {
 
             <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-12 gap-6">
               <div className="max-w-3xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-extrabold tracking-wider uppercase mb-3 border border-amber-500/30">
-                  <Camera className="w-3.5 h-3.5 text-amber-400" /> Case Study: Librod Energy • 10 3D Architectural CAD Renders
-                </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white font-heading">
                   3D Industrial Facility Layout, Chemical Warehouse & Onne LMP Plant
                 </h2>
@@ -1391,9 +1374,6 @@ export default function ProjectsPage() {
 
             <div className="flex flex-col lg:flex-row lg:items-end justify-between mb-8 sm:mb-12 gap-6">
               <div className="max-w-3xl">
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-extrabold tracking-wider uppercase mb-3 border border-amber-500/30">
-                  <Camera className="w-3.5 h-3.5 text-amber-400" /> Case Study: TotalEnergies & Intesat • 5 Standardized Loop Schematics & Automation Tools
-                </div>
                 <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white font-heading">
                   JV Sites Instrument Loop Drawings Standardization & Database Automation
                 </h2>
@@ -1491,9 +1471,6 @@ export default function ProjectsPage() {
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
             <div className="max-w-3xl mb-8 sm:mb-12">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-mcel-purple text-xs font-extrabold tracking-wider uppercase mb-2.5">
-                <Layers className="w-3.5 h-3.5" /> Complete Engineering & Freelancing Record
-              </div>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">
                 Delivered Engineering Contracts & Technical Portfolio
               </h2>

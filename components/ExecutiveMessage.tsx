@@ -93,10 +93,6 @@ export const ExecutiveMessage: React.FC = () => {
 
           {/* Right Column: Corporate Narrative, Vision, Mission & Policy */}
           <div className="lg:col-span-7">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-purple-100 text-mcel-purple text-xs font-extrabold tracking-wider uppercase mb-3 sm:mb-4">
-              <CheckCircle className="w-3.5 h-3.5 text-amber-500" /> Corporate Profile & Commitment
-            </div>
-
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading leading-tight mb-4 sm:mb-6">
               Delivering Engineering Precision That Sets New Industry Benchmarks
             </h2>

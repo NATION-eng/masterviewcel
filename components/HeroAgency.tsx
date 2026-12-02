@@ -205,14 +205,6 @@ export const HeroAgency: React.FC<HeroAgencyProps> = ({ onOpenRfq, onOpenVideo }
             transition={{ duration: 0.5, delay: 0.1 }}
             className="bg-transparent p-0 max-w-2xl relative pb-3 lg:pb-6"
           >
-            {/* Active Discipline Kicker Badge */}
-            <div className="mb-3 sm:mb-4">
-              <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/30 text-xs sm:text-sm font-extrabold uppercase tracking-wider backdrop-blur-md shadow-xs">
-                <span className="w-2 h-2 rounded-full bg-amber-400 animate-pulse" />
-                <span>{active.kicker.replace("— ", "")}</span>
-              </span>
-            </div>
-
             {/* Responsive Bold Headline */}
             <h1 className="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-extrabold text-white font-heading tracking-tight leading-[1.18] sm:leading-[1.12] mb-3 sm:mb-5 drop-shadow-lg">
               {active.title}

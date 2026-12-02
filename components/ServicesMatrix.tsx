@@ -93,9 +93,6 @@ export const ServicesMatrix: React.FC<ServicesMatrixProps> = ({ onSelectService 
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-extrabold tracking-wider uppercase mb-3">
-            <span>Capabilities & Disciplines</span>
-          </div>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 font-heading">
             Our Core Disciplines & Official Services
           </h2>
