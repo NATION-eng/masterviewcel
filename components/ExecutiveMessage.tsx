@@ -2,7 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
-import { Award, ShieldCheck, CheckCircle } from "lucide-react";
+import { Award, ShieldCheck } from "lucide-react";
 
 export const ExecutiveMessage: React.FC = () => {
   return (
@@ -13,22 +13,18 @@ export const ExecutiveMessage: React.FC = () => {
           
           {/* Left Column: MD/CEO Studio Portrait */}
           <div className="lg:col-span-5 relative">
-            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900 group">
+            <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-slate-900">
               <div className="relative w-full h-[340px] sm:h-[440px] lg:h-[500px]">
                 <Image
                   src="/images/engr-jonathan-david-ceo.jpg"
                   alt="Engr. Jonathan David J. - MD/CEO Masterview Consults"
                   fill
-                  className="object-cover object-top filter brightness-95 group-hover:brightness-100 transition-all duration-500"
-                  priority
+                  className="object-cover object-top"
                 />
               </div>
 
               {/* Gradient Information Overlay */}
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-mcel-purple via-mcel-purple/85 to-transparent p-4 sm:p-6 text-white">
-                <span className="inline-block px-2.5 py-1 rounded bg-amber-400 text-purple-950 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider mb-2">
-                  Executive Leadership
-                </span>
                 <h3 className="text-lg sm:text-2xl font-bold font-heading">
                   ENGR. JONATHAN, DAVID J.
                 </h3>
